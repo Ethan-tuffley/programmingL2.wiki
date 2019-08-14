@@ -1,0 +1,2 @@
+# Avoid falling objects 
+You will control a player that can move around the screen in all four directions. The objective of the game is to avoid falling objects, the longer you survive the score will get higher over time. The random objects will come from the top of the screen at different speeds and sizes. If the objects touch you it will be game over. 
